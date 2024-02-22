@@ -1,3 +1,5 @@
+https://pbs.twimg.com/media/GGKZfqTXoAEfovM?format=jpg&name=small
+
 https://pbs.twimg.com/media/GGekXixXgAAw3rW?format=jpg&name=large
 
 
