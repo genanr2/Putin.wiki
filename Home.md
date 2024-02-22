@@ -2,3 +2,5 @@ https://pbs.twimg.com/media/GGekXixXgAAw3rW?format=jpg&name=large
 
 
 https://pbs.twimg.com/media/GFuXJWlXIAA0OSI?format=jpg&name=large
+
+![image](https://github.com/genanr2/Putin/assets/12626781/2355013f-ca5c-4dd6-b0bc-f4873b9df3ba)
