@@ -6,6 +6,8 @@ https://pbs.twimg.com/media/GGo02liXIAIR7mX?format=jpg&name=small
 
 https://pbs.twimg.com/media/GGU93cJXEAATUMA?format=jpg&name=small
 
+https://pbs.twimg.com/media/GG9XLcoXUAAEwF6?format=jpg&name=small
+
 https://pbs.twimg.com/media/GGekXixXgAAw3rW?format=jpg&name=large
 
 
