@@ -22,3 +22,5 @@ https://pbs.twimg.com/media/GF2UmR5WgAAPzuz?format=jpg&name=small
 
 https://pbs.twimg.com/media/GF2UmR5WgAAPzuz?format=jpg&name=large
 
+![image](https://github.com/genanr2/Putin/assets/12626781/bec5ba27-ffa7-4c7c-be6b-2c46c3a44b70)
+
