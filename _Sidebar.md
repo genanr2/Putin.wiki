@@ -1,1 +1,0 @@
-https://pbs.twimg.com/media/GU2Zs1LX0AAhKWM?format=jpg&name=small
